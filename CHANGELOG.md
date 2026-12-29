@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.1
+
+Keep the original free results visible after closing unpaid checkout. Retry account sync without granting additional free results while offline.
+
+修复访客关闭未付款订单后，刷新页面暂时看不到已解锁引用的问题。离线时保留原有记录，不增加额度。
+
 ## 0.8.0
 
 Add author lookup and CSV paper lists. Review the top 3 citations free across papers, including ordinary citations. Unlock all citations with a CNY 99 one-year pass. No automatic renewal. Signed-in accounts sync citation identifiers as hashes. Confirm evidence before export.
