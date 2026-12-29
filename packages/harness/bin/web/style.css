@@ -722,6 +722,35 @@ aside {
     font-size: 12px;
   }
 }
+.allowance {
+  margin-top: 16px;
+  border-left: 4px solid var(--g);
+}
+.paperChoice {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  overflow-wrap: anywhere;
+}
+.paperChoice input {
+  width: auto;
+}
+#account-slot:empty {
+  display: none;
+}
+#modal button {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  nav header {
+    flex-wrap: wrap;
+    height: auto;
+  }
+  nav .tools {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}
 
 /*
  * Account button, account panel, upgrade dialog, email sign-in form and payment view.

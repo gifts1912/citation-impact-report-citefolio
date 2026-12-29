@@ -4,8 +4,8 @@
   "displayNameShort": "Citation Report · CiteFolio",
   "displayNameZh": "论文查引与引用报告 · 引证簿 CiteFolio",
   "displayNameMiniZh": "论文查引·CiteFolio",
-  "description": "Citation Impact Report: Find citing papers with OpenAlex, locate PDF citations and review expert matches. Export 2 formats locally after review. Public beta.",
-  "descriptionZh": "论文查引与引用报告：用 DOI 或标题查代表作被引，导入施引论文，定位 PDF 引用原文，核对院士、图灵奖得主署名和同行评价。人工确认后在本机导出 HTML、CSV 两种基金申报材料。公开测试版。",
+  "description": "Citation Impact Report: Find citing papers with OpenAlex, locate PDF citations and review expert matches. Export 2 formats locally after review. First 3 citations free across papers.",
+  "descriptionZh": "论文查引与引用报告：用 DOI 或标题查代表作被引，导入施引论文，定位 PDF 引用原文，核对院士、图灵奖得主署名和同行评价。人工确认后在本机导出 HTML、CSV 两种基金申报材料。前 3 条引用免费，跨论文累计。",
   "capabilities": [
     "Find citing papers by DOI or import CSV",
     "Locate citation context in PDFs and XML",
@@ -97,5 +97,5 @@
     "harness": "dsh-citation-impact-report-citefolio",
     "mcp": "citation-impact-report-citefolio-mcp"
   },
-  "githubDescription": "Citation Impact Report: Find citing papers with OpenAlex, locate PDF citations and review expert matches. Export 2 formats locally after review. Public beta. 论文查引与引用报告 · 引证簿 CiteFolio。定位 PDF 引用原文，复核专家署名与评价。DeepSeek Harness · MCP · Cursor · Codex · VS Code"
+  "githubDescription": "Citation Impact Report: Find citing papers with OpenAlex, locate PDF citations and review expert matches. Export 2 formats locally after review. First 3 citations free across papers. 论文查引与引用报告 · 引证簿 CiteFolio。定位 PDF 引用原文，复核专家署名与评价。DeepSeek Harness · MCP · Cursor · Codex · VS Code"
 }

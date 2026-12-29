@@ -1,10 +1,12 @@
 # 论文查引与引用报告 · 引证簿 CiteFolio
 
-**0.7.0 公开测试版** · [官网](https://zhiyuanv.com/citefolio.html) · [安装包](https://github.com/gifts1912/citation-impact-report-citefolio/releases)
+**0.8.0** · [官网](https://zhiyuanv.com/citefolio.html) · [安装包](https://github.com/gifts1912/citation-impact-report-citefolio/releases)
 
 论文查引与引用报告，适合准备代表作、基金申报与评审材料。按 DOI 或标题查询被引，导入施引论文，定位 PDF 引用原文，逐条复核后导出。
 
 ![引证簿演示，虚构样例](https://zhiyuanv.com/gifs/demo-citefolio-zh.gif)
+
+**前 3 条引用免费，跨代表作累计。** 普通引用也计入，重复查看不扣额度。第 4 条起开通 Pro 查看全部引用。中国大陆微信支付 ￥99/年，到期不自动续费，模型费用另计。未登录时按本机记录，登录后同步引用标识摘要。
 
 ## 安装
 
@@ -23,7 +25,7 @@ dsh plugin --profile desktop add dsh-citation-impact-report-citefolio
 在本地工作区输入 `/citefolio`，点击“示例”体验虚构数据。也可用 Node.js 24 或更高版本独立启动。
 
 ```bash
-npx -y citation-impact-report-citefolio-mcp@0.7.0 serve --open
+npx -y citation-impact-report-citefolio-mcp@0.8.0 serve --open
 ```
 
 ## 功能

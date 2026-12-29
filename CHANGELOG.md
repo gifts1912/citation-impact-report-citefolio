@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0
+
+Add author lookup and CSV paper lists. Review the top 3 citations free across papers, including ordinary citations. Unlock all citations with a CNY 99 one-year pass. No automatic renewal. Signed-in accounts sync citation identifiers as hashes. Confirm evidence before export.
+
+新增作者查找和批量导入代表作。按价值排序，跨代表作累计免费查看 3 条，普通引用也计入。第 4 条起 ￥99/年解锁全部，到期不自动续费。登录后按账号同步引用标识摘要。导出前仍需逐条核实。
+
 ## 0.7.0
 
 Public beta for citation impact reports. Review PDF evidence, group citations, possible expert matches and cross-sentence references. Confirm each item before export. Includes a fictional offline demo.
