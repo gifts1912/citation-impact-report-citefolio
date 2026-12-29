@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="lease" content="LEASE_VALUE" />
+    <link rel="icon" href="data:," />
+    <title>引证簿 · CiteFolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <header class="wrap">
+        <div class="brand row">
+          <svg width="30" height="30" viewBox="0 0 32 32">
+            <rect width="32" height="32" rx="8" fill="#006c5c" />
+            <path
+              d="M8 7h10m-10 5h16M8 17h7m-7 5h4"
+              stroke="#fff"
+              stroke-width="2.4"
+            />
+            <path
+              d="M16 22l3 3 6-8"
+              fill="none"
+              stroke="#f7d58c"
+              stroke-width="2.6"
+            /></svg
+          >引证簿 <small>CiteFolio</small>
+        </div>
+        <div class="tools">
+          <button id="home">我的查引</button><button id="demo">示例</button
+          ><button id="lang">EN</button>
+        </div>
+      </header>
+    </nav>
+    <main class="wrap" id="app"></main>
+    <div id="notice" hidden role="status"></div>
+    <dialog id="modal"></dialog>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/citation-impact-report-citefolio",
+  "title": "Citation Impact Report · CiteFolio",
+  "description": "Citation Impact Report — Find citing papers and review PDF evidence locally.",
+  "version": "0.7.0",
+  "websiteUrl": "https://zhiyuanv.com/citefolio.html",
+  "repository": {
+    "url": "https://github.com/gifts1912/citation-impact-report-citefolio",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/gifts1912/citation-impact-report-citefolio/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "citation-impact-report-citefolio-mcp",
+      "version": "0.7.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

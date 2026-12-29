@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>引证簿 · 代表作查引工作台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f3;color:#182f31;font:14px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;--g:#006c5c;--line:#dce4de;--muted:#617474}
+button,input{font:inherit}button{cursor:pointer;border:1px solid #cdd9d4;border-radius:7px;background:#fff;color:inherit;padding:8px 15px;font-weight:550}button:hover{background:#eff7f4;border-color:var(--g)}button:focus-visible{outline:3px solid #cd853c;outline-offset:2px}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--g);color:white;border-color:var(--g)}button.primary:hover{background:#064e47}
+.wrap{width:min(1170px,94%);margin:auto}.row,header,.tools,.space{display:flex;align-items:center;gap:12px}.space{justify-content:space-between;flex-wrap:wrap}header{height:70px;justify-content:space-between}nav{background:#fff;border-bottom:1px solid var(--line)}.brand{font-size:19px;font-weight:750;letter-spacing:.5px}.brand small{font-size:15px;font-weight:550;color:var(--g);letter-spacing:0}.logo{width:32px;height:32px}.demo,.note,small{color:var(--muted);font-size:13px}.demo{padding:3px 10px;background:#faf1e2;color:#94571f;border-radius:5px}.hero{margin:24px 0 20px;border-radius:14px;background:#103e3c;color:white;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px 30px}.hero small{color:#badad2;letter-spacing:.5px}.hero h1{font-size:23px;margin:5px 0 6px;line-height:1.4}.hero .note{color:#c9e0da}.stats{display:flex;gap:0;flex-shrink:0}.stats div{padding:0 25px;border-left:1px solid #ffffff30;text-align:center}.stats div:last-child{padding-right:0}.stats b{display:block;font:500 33px/1.25 Georgia;color:#ffedbe}.stats span{color:#d8e7e1;font-size:13px}
+.grid{display:grid;grid-template-columns:34% 1fr;gap:18px;align-items:start}.panel{border-radius:13px;background:white;border:1px solid var(--line);overflow:hidden}.pad{padding:21px 24px}.filters{padding:16px 18px 14px}.filters h2{margin:0 0 12px}.tab{font-size:13px;padding:5px 10px;border:none;color:#566b6a}.tab.on{background:#e1f1eb;color:var(--g)}h2{font-size:17px;margin:0}h3{font-size:19px;margin:5px 0;line-height:1.5}.item{border:none;border-radius:0;border-top:1px solid #e4e9e5;display:block;width:100%;padding:15px 20px 16px;text-align:left;font-weight:400}.item.active{background:#eef8f4;box-shadow:inset 3px 0 var(--g)}.item strong{display:block;font-size:15px;margin-bottom:4px}.item .note{font-size:12px}.badge{background:#ecf1ef;color:#5a6c6c;display:inline-block;font-size:12px;line-height:21px;padding:0 7px;border-radius:4px}.green{color:#006853;background:#def3e9}.amber{color:#935522;background:#fff0d9}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.code{font:600 12px/1.5 ui-monospace,monospace;color:var(--g);letter-spacing:1px;margin-right:8px}.source{margin-top:18px;background:#f8f7f1;border:1px solid #eeeadd;padding:17px 20px;border-radius:9px}.source p{font:17px/1.58 Georgia,serif;color:#595a4d;margin:10px 0;overflow-wrap:anywhere}mark{background:#ffebac;color:#292d28}.source summary{cursor:pointer;color:var(--g);font-size:13px}.source details{border-top:1px solid #e5e3d5;padding-top:10px}.source details div{margin-top:6px;font-size:13px}.facts{display:grid;grid-template-columns:85px 1fr;gap:9px;padding:17px 0 0;font-size:13px}.facts span{color:#647676}.actions{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}.draft{margin:12px 0 16px;font-size:15px;color:#183e39}.line{border-top:1px solid var(--line);padding:17px 24px}.label{font-weight:650;color:#056451}.tools{gap:7px;flex-wrap:wrap}.foot{padding:20px 0 38px;text-align:center}.check{display:flex;align-items:flex-start;gap:6px;margin-top:11px;font-size:13px}input{accent-color:var(--g)}.tools button{font-size:13px}dialog{width:min(730px,95vw);padding:24px;border:none;border-radius:14px;color:#183633;box-shadow:0 20px 100px #0002}dialog::backdrop{background:#091e1ebb}.record{padding:14px 0;border-top:1px solid var(--line);break-inside:avoid}.record p{margin:6px 0}#status{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);padding:10px 18px;background:#102e2c;color:white;border-radius:7px;z-index:5}textarea{width:100%;height:160px;font:inherit}.report-text{white-space:pre-wrap}.empty{padding:28px}
+@media(max-width:930px){.hero{align-items:flex-start;flex-direction:column;gap:15px}.stats{width:100%;justify-content:space-between}.stats div{padding:0 10px;flex:1}.stats div:first-child{border:none}.grid{grid-template-columns:37% 1fr}.pad,.line{padding:17px}.item{padding:13px}}
+@media(max-width:690px){.grid{display:block}.hero{padding:17px;margin:14px 0}.hero h1{font-size:19px}.stats div{padding:0 3px}.stats b{font-size:26px}.stats span{font-size:12px}header{height:58px}.brand small{display:none}.brand{gap:7px}.demo{font-size:11px;padding:3px 6px}.navbtn{font-size:12px;padding:6px 9px}.filters{padding:12px}.filters h2{margin-bottom:6px}#list{max-height:230px;overflow:auto}#detail{margin-top:12px}.facts{grid-template-columns:61px 1fr}.tools button{padding:8px 10px}.source{padding:12px}.source p{font-size:16px}.item strong{font-size:14px}.item .tags{margin-top:4px}dialog{padding:16px}}
+@media print{body{background:white}body>nav,main,#status,.no-print,dialog{display:none!important}#print{display:block!important}.record{page-break-inside:avoid}}
+</style>
+<nav><header class="wrap"><div class="row brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#006c5c"/><path d="M8 7h10m-10 5h16M8 17h7m-7 5h4" stroke="#fff" stroke-width="2.4"/><path d="M16 22l3 3 6-8" fill="none" stroke="#f7d58c" stroke-width="2.6"/></svg>引证簿 <small>CiteFolio</small></div><div class="row"><span class="demo">虚构样例 · 离线演示</span><button class="navbtn" onclick="resetDemo()">重置样例</button></div></header></nav>
+<main class="wrap"><section class="hero"><div><small>代表作 01　/　2022 年　/　周予等</small><h1>稀疏传感网络的缺测重建方法</h1><div class="note">演示清单 · 按施引论文去重 · 排除任一共同作者</div></div><div class="stats"><div><b>5</b><span>施引论文</span></div><div><b>4</b><span>定位原文</span></div><div><b>1</b><span>共同作者</span></div><div><b id="count"></b><span>已纳入</span></div></div></section>
+<div class="grid"><aside class="panel"><div class="filters"><h2>施引论文</h2><div id="filters"></div></div><div id="list"></div></aside>
+<section class="panel" id="detail"><div class="pad" id="paper"></div><div class="line"><div class="space"><h2>申报段落预览</h2><span class="note" id="n"></span></div><div class="draft" id="draft"></div><div class="space"><span class="note">附证据编号 · 仅含已确认内容</span><div class="tools"><button onclick="report()">查看报告</button><button class="primary" id="copy" onclick="copyText()">复制申报段落</button></div></div></div></section></div>
+<div class="foot note">交互原型 · 所有人名、称号、论文、引文与目录均为虚构，仅供演示。关闭页面后不保留操作。</div></main>
+<dialog id="modal"></dialog><div hidden id="print"></div><div hidden id="status" role="status"></div>
+<script>
+const $=id=>document.getElementById(id)
+const papers=[
+{title:'城市传感数据的稳健估计',meta:'林夏、何墨、顾远 · 2025 · 城市计算研究',tags:['明确肯定','院士署名','关注期刊'],page:'第 6 页 · §4.2 · [12]',pre:'We assessed five estimators under simulated data loss.',quote:'On the two urban datasets, the estimator proposed in [12] was particularly robust to missing observations.',post:'Performance in rural networks remains untested.',ref:'[12] Zhou Y. et al. Missing Data Reconstruction in Sparse Sensor Networks. 2022.',who:'第三作者顾远。示例院士名录记录当选年为 2021，个人成果页列有该文。已核对同一人，未见共同作者。',venue:'命中自选目录《城市计算期刊》2025 版第 3 项。',why:'明确评价了 [12] 的稳健性。范围仅限两个城市数据集，未测试乡村网络。',sentence:'《城市传感数据的稳健估计》指出，在所测试的两个城市数据集上，该方法对观测缺失表现出较强的稳健性〔E01〕。'},
+{title:'低功耗监测站的数据补全',meta:'程知、夏一 · 2024 · 传感系统通讯',tags:['实际采用','中性'],page:'第 4 页 · §3.1 · [8]',pre:'We sampled measurements at ten-minute intervals.',quote:'We used the method of Zhou et al. [8] to reconstruct missing station readings.',post:'We then averaged the reconstructed time series.',ref:'[8] Zhou Y. et al. Missing Data Reconstruction in Sparse Sensor Networks. 2022.',who:'作者清单已核对，未见共同作者。未匹配到已确认的专家。',venue:'未命中自选目录。',why:'作者明确采用了该方法，未评价效果。可用来说明实际用途。',sentence:'《低功耗监测站的数据补全》采用该方法重建了监测站缺失的读数〔E02〕。'},
+{title:'传感网络插补算法综述',meta:'乔初、R. Vale · 2025 · 信号评论',tags:['多篇并引','图灵奖同名待核'],page:'第 2 页 · §1 · [5–9]',pre:'Several families of algorithms have been proposed.',quote:'Recent methods [5–9] have improved reconstruction in some settings.',post:'It is unclear which approach generalizes best.',ref:'[7] Zhou Y. et al. Missing Data Reconstruction in Sparse Sensor Networks. 2022.',who:'第二作者与示例图灵奖得主缩写相同，缺少可比对的作者标识。与代表作作者未见重合。',venue:'未命中自选目录。',why:'[7] 位于并引范围，无法单独归因。即使确认署名，也不能把这句话写成获奖者的个人评价。',sentence:'《传感网络插补算法综述》将本研究与其他重建方法一并列举〔E03〕。'},
+{title:'边缘设备上的插补实验',meta:'安禾、周予 · 2024 · 城市计算研究',tags:['共同作者','默认排除'],page:'第 7 页 · §5 · [16]',pre:'The devices operated offline.',quote:'We extended our earlier approach [16] to battery-powered devices.',post:'Memory use varied with the sampling rate.',ref:'[16] Zhou Y. et al. Missing Data Reconstruction in Sparse Sensor Networks. 2022.',who:'第二作者周予与代表作第一作者身份标识相同。',venue:'命中自选目录《城市计算期刊》2024 版第 3 项。',why:'当前按任一共同作者重合排除。该记录保留在复核清单。',block:'共同作者重合，已排除'},
+{title:'极端天气下的测量误差',meta:'余青等 · 2026 · 环境监测学报',tags:['缺少全文','关注期刊'],who:'署名尚未补全，暂不能确认作者是否重合。',venue:'命中自选目录《环境研究期刊》2026 版第 8 项。',why:'导入清单只给出了题录关系。下一步需补这篇施引论文的可读 PDF，核对参考条目与正文。',block:'缺少施引全文，暂不可纳入'}]
+let selected=0,filter=0,approved=new Set([1]),identity=false,timer
+const code=i=>'E0'+(i+1),labels=['全部','专家线索','已纳入','已排除 / 缺件']
+function visible(i){return [true,i===0||i===2,approved.has(i),!!papers[i].block][filter]}
+function paragraph(){return papers.map((p,i)=>approved.has(i)?p.sentence:'').join('')}
+function status(i){return approved.has(i)?'已纳入':papers[i].block?'不可纳入':'待复核'}
+function tag(t){return '<span class="badge '+(/明确|采用|已纳入/.test(t)?'green':/待核|共同|缺少/.test(t)?'amber':'')+'">'+t+'</span>'}
+// The example publications and evidence quotes retain their original language.
+const english = new URLSearchParams(location.search).get("lang")==="en"
+const labelsEn = {
+  "虚构样例 · 离线演示":"Offline demo", "重置样例":"Reset", "代表作 01　/　2022 年　/　周予等":"Work 01 · 2022 · Zhou et al.",
+  "演示清单 · 按施引论文去重 · 排除任一共同作者":"Sample list · Unique citing papers · Coauthors excluded",
+  "施引论文":"Citing papers", "定位原文":"Located", "共同作者":"Coauthor", "已纳入":"Included", "全部":"All", "专家线索":"Experts",
+  "已排除 / 缺件":"Excluded / missing", "待复核":"To review", "不可纳入":"Excluded", "引用原文":"Quotation",
+  "核对文末参考条目":"Check reference", "作者核验":"Authors", "刊会依据":"Venue", "引用判断":"Assessment",
+  "仅有题录关系":"Metadata only", "尚未获取施引论文，不能判断引用态度。":"Full text required to assess stance.",
+  "在报告附录列出已核实的院士署名与年份":"Include verified names and years in the appendix",
+  "建议表述":"Suggested text", "撤销纳入":"Remove", "已核对原文，纳入材料":"Checked against source, include",
+  "申报段落预览":"Draft preview", "附证据编号 · 仅含已确认内容":"Confirmed items with evidence IDs",
+  "查看报告":"View report", "复制申报段落":"Copy draft", "返回复核":"Back to review", "打印 / 存为 PDF":"Print / save PDF",
+  "暂无选中证据":"No evidence selected", "暂无已确认内容。请先复核一条引文。":"Review a citation to start.",
+  "还没有纳入的论文，回到“全部”复核第一条。":"No papers included. Choose All to review a paper.",
+  "交互原型 · 所有人名、称号、论文、引文与目录均为虚构，仅供演示。关闭页面后不保留操作。":"Fictional data for demonstration only. Changes are discarded on close.",
+  "明确肯定":"Positive", "院士署名":"Academy member", "关注期刊":"Tracked journal", "实际采用":"Applied", "中性":"Neutral",
+  "多篇并引":"Grouped", "图灵奖同名待核":"Namesake to check", "默认排除":"Excluded by default", "缺少全文":"No full text",
+  "已从申报段落移除":"Removed from draft", "已更新申报段落":"Draft updated", "已恢复初始示例":"Sample reset",
+  "署名设置已更改，请重新确认本条":"Author settings changed. Review this item again.", "已复制含证据编号的示例段落":"Copied draft and evidence IDs"
+}
+function localize(root){
+  if(!english)return
+  document.documentElement.lang="en"
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT)
+  while(walker.nextNode()){
+    const node=walker.currentNode, value=node.data.trim()
+    if(Object.hasOwn(labelsEn,value))node.data=labelsEn[value]
+    else if(/^证据 E[0-9]+$/.test(value))node.data=value.replace("证据","Evidence")
+  }
+}
+function render(){
+ const items=papers.map((_,i)=>i).filter(visible)
+ if(!items.includes(selected))selected=items[0]??-1
+ $('filters').innerHTML=labels.map((l,i)=>'<button class="tab '+(i===filter?'on':'')+'" aria-pressed="'+(i===filter)+'" onclick="filter='+i+';render()">'+l+'</button>').join('')
+ $('list').innerHTML=items.map(i=>{const p=papers[i];return '<button class="item '+(selected===i?'active':'')+'" aria-pressed="'+(selected===i)+'" onclick="pick('+i+')"><strong><span class="code">'+code(i)+'</span>'+p.title+'</strong><div class="note">'+p.meta+'</div><div class="tags">'+p.tags.map(tag).join('')+(approved.has(i)?tag('已纳入'):'')+'</div></button>'}).join('')||'<div class="empty">还没有纳入的论文，回到“全部”复核第一条。</div>'
+ const i=selected,p=papers[i]
+ $('paper').innerHTML=!p?'<h2>暂无选中证据</h2>':'<div class="space"><span class="code">证据 '+code(i)+'</span>'+tag(status(i))+'</div><h3>'+p.title+'</h3><div class="note">'+p.meta+'</div><div class="source">'+(p.quote?'<div class="space"><b>引用原文</b><small>PDF '+p.page+'</small></div><p>'+p.pre+' <mark>'+p.quote+'</mark> '+p.post+'</p><details><summary>核对文末参考条目</summary><div>'+p.ref+'</div></details>':'<b>仅有题录关系</b><div>尚未获取施引论文，不能判断引用态度。</div>')+'</div><div class="facts"><span>作者核验</span><div>'+p.who+'</div><span>刊会依据</span><div>'+p.venue+'</div><span>引用判断</span><div>'+p.why+'</div></div>'+(i===0?'<label class="check"><input type="checkbox" '+(identity?'checked':'')+' onchange="identity=this.checked;approved.delete(0);render();toast(\'署名设置已更改，请重新确认本条\')">在报告附录列出已核实的院士署名与年份</label>':'')+'<div class="actions">'+(p.block?'<div class="note">'+p.block+'</div>':'<div class="label">建议表述</div><div class="draft">'+p.sentence+'</div><button class="'+(approved.has(i)?'':'primary')+'" onclick="toggleItem()">'+(approved.has(i)?'撤销纳入':'已核对原文，纳入材料')+'</button>')+'</div>'
+ $('count').textContent=approved.size;$('draft').textContent=paragraph()||'暂无已确认内容。请先复核一条引文。';$('copy').disabled=!approved.size;$('n').textContent=approved.size+' 条 · '+paragraph().length+' 字符'
+ if(english)$('n').textContent=approved.size+' items · '+paragraph().length+' characters'
+ localize(document.body)
+}
+function pick(i){selected=i;render();if(innerWidth<=690)$('detail').scrollIntoView({block:'start'})}
+function toggleItem(){const old=approved.has(selected);old?approved.delete(selected):approved.add(selected);render();toast(old?'已从申报段落移除':'已更新申报段落')}
+function resetDemo(){filter=selected=0;approved=new Set([1]);identity=false;render();toast('已恢复初始示例')}
+function toast(t){clearTimeout(timer);$('status').textContent=english?(labelsEn[t]||t):t;$('status').hidden=false;timer=setTimeout(()=>$('status').hidden=true,2300)}
+async function copyText(){const t='【虚构样例，仅供演示】'+paragraph();try{await navigator.clipboard.writeText(t);toast('已复制含证据编号的示例段落')}catch{$('modal').innerHTML='<h2>请手动复制示例段落</h2><textarea readonly></textarea><button onclick="this.closest(\'dialog\').close()">关闭</button>';localize($('modal'));$('modal').showModal();const a=document.querySelector('textarea');a.value=t;a.select()}}
+function buildReport(){
+ return '<small>虚构样例 · 个人整理 · 不作检索证明</small><h2>代表作引用报告</h2><h3>稀疏传感网络的缺测重建方法</h3><p>来源为演示清单，共 5 篇。已定位 4 篇，其中 1 篇有共同作者。按任一作者重合排除。纳入 '+approved.size+' 篇。</p><div class="label">申报段落</div><p>'+ (paragraph()||'暂无已确认内容')+'</p>'+papers.map((p,i)=>!approved.has(i)?'':'<section class="record"><b>〔'+code(i)+'〕'+p.title+'</b><div>'+p.meta+' · PDF '+p.page+'</div><p>'+p.pre+' <mark>'+p.quote+'</mark> '+p.post+'</p><div>'+p.ref+'</div><p>'+p.why+'</p><small>'+p.venue+(i===0&&identity?' 署名附注（虚构）：第三作者顾远，示例名录当选院士年份为 2021。':'')+'</small></section>').join('')+'<div class="record"><b>其余记录</b>'+papers.map((p,i)=>approved.has(i)?'':'<div>'+code(i)+'　'+p.title+' · '+(p.block||'待复核')+'</div>').join('')+'</div>'
+}
+window.addEventListener('beforeprint',()=>{$('print').innerHTML=buildReport()})
+function report(){
+ const content=buildReport()
+ $('print').innerHTML=content;$('modal').innerHTML='<div class="space no-print"><button onclick="this.closest(\'dialog\').close()">返回复核</button><button class="primary" onclick="this.closest(\'dialog\').close();window.print()">打印 / 存为 PDF</button></div><br>'+content;localize($('modal'));$('modal').showModal();$('modal').scrollTop=0
+}
+render()
+</script></html>

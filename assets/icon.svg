@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs><linearGradient id="folio" x2=".85" y2="1"><stop stop-color="#057f80"/><stop offset="1" stop-color="#082e48"/></linearGradient></defs>
+<rect width="256" height="256" rx="56" fill="url(#folio)"/>
+<path d="M46 53Q92 43 128 66Q164 43 210 53V183Q164 173 128 198Q92 173 46 183Z" fill="#fafff7"/>
+<path d="M128 66V198" stroke="#bde3de" stroke-width="6"/>
+<path fill="#0b6067" d="M70 89h36v34q0 28-32 34v-17q14-3 14-17H70z"/>
+<path fill="#f7a137" d="M150 89h36v34q0 28-32 34v-17q14-3 14-17h-18z"/>
+</svg>

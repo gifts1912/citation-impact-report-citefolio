@@ -1,0 +1,90 @@
+{
+  "name": "dsh-citation-impact-report-citefolio",
+  "version": "0.7.0",
+  "description": "Citation Impact Report: Find citing papers with OpenAlex, locate PDF citations and review expert matches. Export 2 formats locally after review. Public beta.",
+  "homepage": "https://zhiyuanv.com/citefolio.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/citation-impact-report-citefolio.git"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "citation impact report",
+    "citation report",
+    "citation impact",
+    "research impact",
+    "citing papers",
+    "citation analysis",
+    "citation context",
+    "citation search",
+    "PDF citations",
+    "OpenAlex",
+    "Crossref",
+    "OpenCitations",
+    "DOI",
+    "JATS",
+    "TEI",
+    "research",
+    "citation",
+    "pdf",
+    "deepseek harness",
+    "mcp",
+    "citefolio",
+    "论文查引",
+    "查引",
+    "引用报告",
+    "论文被引",
+    "被引查询",
+    "引用分析",
+    "引文定位",
+    "引用原文",
+    "代表作",
+    "院士引用",
+    "同行评价",
+    "基金申报",
+    "图灵奖",
+    "科研助手",
+    "引证簿"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "LICENSE.md",
+    "icon.png",
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
