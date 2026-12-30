@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.4 - 2026-12-30
+
+- Record a referred installation on first panel use without requiring an additional task or menu click.
+
 ## 0.8.3 - 2026-12-30
 
 - Restore panel navigation, workspace resolution and separate report generation from citation checks.
