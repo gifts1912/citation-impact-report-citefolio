@@ -1,6 +1,6 @@
 # Citation Impact Report · CiteFolio
 
-**论文查引与引用报告 · 引证簿 CiteFolio** · 0.8.7 · [中文说明](https://github.com/gifts1912/citation-impact-report-citefolio/blob/main/README.zh.md) · [Website](https://zhiyuanv.com/en/citefolio.html)
+**论文查引与引用报告 · 引证簿 CiteFolio** · 0.8.8 · [中文说明](https://github.com/gifts1912/citation-impact-report-citefolio/blob/main/README.zh.md) · [Website](https://zhiyuanv.com/en/citefolio.html)
 
 Citation Impact Report for DeepSeek Harness. Find citing papers, locate PDF citations and check the wording around each reference before you quote it in a research proposal.
 
@@ -13,19 +13,19 @@ The first 3 citations across papers are free. Ordinary citations count. Sign in 
 For DeepSeek Harness Web, run the command below and restart the host.
 
 ```bash
-dsh plugin --profile web add dsh-citation-impact-report-citefolio@0.8.7
+dsh plugin --profile web add dsh-citation-impact-report-citefolio@0.8.8
 ```
 
 For Desktop, start the application once, quit it fully, run the following command and reopen it.
 
 ```bash
-dsh plugin --profile desktop add dsh-citation-impact-report-citefolio@0.8.7
+dsh plugin --profile desktop add dsh-citation-impact-report-citefolio@0.8.8
 ```
 
 Open a local workspace, type `/citefolio` and try **Demo**. The sample papers and credentials are fictional. To work outside Harness, install Node.js 24 or later and open the local page.
 
 ```bash
-npx -y citation-impact-report-citefolio-mcp@0.8.7 serve --open
+npx -y citation-impact-report-citefolio-mcp@0.8.8 serve --open
 ```
 
 ## Features
@@ -45,7 +45,7 @@ Suppose a paper mentions two methods together and calls “the latter” robust.
 
 ## MCP and editors
 
-Use `npx` as the stdio command with arguments `-y`, `citation-impact-report-citefolio-mcp@0.8.7` and `mcp`, or import the configuration from the repository. Ask for `open_citefolio_panel`. In VS Code, select **CiteFolio** in the status bar. For Codex, add the marketplace and choose CiteFolio.
+Use `npx` as the stdio command with arguments `-y`, `citation-impact-report-citefolio-mcp@0.8.8` and `mcp`, or import the configuration from the repository. Ask for `open_citefolio_panel`. In VS Code, select **CiteFolio** in the status bar. For Codex, add the marketplace and choose CiteFolio.
 
 ```bash
 codex plugin marketplace add gifts1912/citation-impact-report-citefolio

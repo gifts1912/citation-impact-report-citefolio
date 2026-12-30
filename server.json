@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/citation-impact-report-citefolio",
   "title": "Citation Impact Report · CiteFolio",
   "description": "Citation Impact Report — Find citing papers and review PDF evidence locally.",
-  "version": "0.8.7",
+  "version": "0.8.8",
   "websiteUrl": "https://zhiyuanv.com/citefolio.html",
   "repository": {
     "url": "https://github.com/gifts1912/citation-impact-report-citefolio",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "citation-impact-report-citefolio-mcp",
-      "version": "0.8.7",
+      "version": "0.8.8",
       "transport": {
         "type": "stdio"
       },
