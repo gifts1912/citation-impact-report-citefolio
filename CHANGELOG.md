@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.2 (2026-12-30)
+
+- Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
+
 ## 0.8.1
 
 Keep the original free results visible after closing unpaid checkout. Retry account sync without granting additional free results while offline.
