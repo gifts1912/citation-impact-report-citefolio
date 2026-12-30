@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.3 - 2026-12-30
+
+- Restore panel navigation, workspace resolution and separate report generation from citation checks.
+
 ## 0.8.2 (2026-12-30)
 
 - Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
