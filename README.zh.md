@@ -1,6 +1,6 @@
 # 论文查引与引用报告 · 引证簿 CiteFolio
 
-**0.8.1** · [官网](https://zhiyuanv.com/citefolio.html) · [安装包](https://github.com/gifts1912/citation-impact-report-citefolio/releases)
+**0.8.7** · [官网](https://zhiyuanv.com/citefolio.html) · [安装包](https://github.com/gifts1912/citation-impact-report-citefolio/releases)
 
 论文查引与引用报告，适合准备代表作、基金申报与评审材料。按 DOI 或标题查询被引，导入施引论文，定位 PDF 引用原文，逐条复核后导出。
 
@@ -13,19 +13,19 @@
 DeepSeek Harness 网页版执行以下命令并重启。
 
 ```bash
-dsh plugin --profile web add dsh-citation-impact-report-citefolio@0.8.1
+dsh plugin --profile web add dsh-citation-impact-report-citefolio@0.8.7
 ```
 
 桌面版先启动一次，完全退出后执行以下命令，再打开应用。
 
 ```bash
-dsh plugin --profile desktop add dsh-citation-impact-report-citefolio@0.8.1
+dsh plugin --profile desktop add dsh-citation-impact-report-citefolio@0.8.7
 ```
 
 在本地工作区输入 `/citefolio`，点击“示例”体验虚构数据。也可用 Node.js 24 或更高版本独立启动。
 
 ```bash
-npx -y citation-impact-report-citefolio-mcp@0.8.1 serve --open
+npx -y citation-impact-report-citefolio-mcp@0.8.7 serve --open
 ```
 
 ## 功能
